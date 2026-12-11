@@ -3,10 +3,11 @@ jaxpi/
 
 # Resultados guardados por el notebook (soluciones de Newton y pesos de las redes)
 resultados_guardados/
+datos_generados/
 *.pkl
 
 # Datos generados por el notebook (se regeneran al correrlo). Descomentar para no versionarlos:
-# *.npz
+*.npz
 
 # Jupyter y Python
 .ipynb_checkpoints/
@@ -17,3 +18,13 @@ venv/
 
 # Sistema operativo
 .DS_Store
+
+# Docs extra
+SINDy.pdf
+Final Presentation.pdf
+PDE_Assignments.pdf
+Presentacion_Final.pptx
+Presentacion_Final.pdf
+
+# Codigos de clases
+/codigos_de_clases
