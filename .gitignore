@@ -1,10 +1,10 @@
 # JAX-PI se clona aparte (celda de instalación del notebook)
 jaxpi/
 
-# Resultados guardados por el notebook (soluciones de Newton y pesos de las redes)
-resultados_guardados/
-datos_generados/
-*.pkl
+# Resultados guardados por el notebook (soluciones de Euler y pesos de las redes)
+#resultados_guardados/
+#datos_generados/
+#*.pkl
 
 # Datos generados por el notebook (se regeneran al correrlo). Descomentar para no versionarlos:
 *.npz
